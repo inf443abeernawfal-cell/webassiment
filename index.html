@@ -1,173 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Fine Arts Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Fine Arts Studio</title>
     <link rel="stylesheet" href="web.css">
 </head>
 <body>
 
-    <div class="header">
-        <h2>Fine Arts Studio</h2>
-        <a href="#" id="link-home" class="active" onclick="showPage('home')">Home</a> |
-        <a href="#" id="link-about" onclick="showPage('about')">About</a> |
-        <a href="#" id="link-contact" onclick="showPage('contact')">Contact</a>
-        <br><br>
-        <button onclick="changeTheme()">Dark / Light Mode</button>
-    </div>
+    <header>
+        <div class="logo">Fine Arts Studio</div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="content.html">Contact</a>
+        </nav>
+        <button type="button" onclick="changeTheme()">Dark Mode</button>
+    </header>
 
-    <!-- Home Page -->
-    <div id="home" class="box">
-        <h1>Welcome to Fine Arts Studio</h1>
-        <p>A simple creative space for painting, drawing, and art lovers in Babylon.</p>
-        <button onclick="showPage('about')">About Us</button>
-        <button onclick="toggleInfo()">Show / Hide Hours</button>
+    <main>
+        <section class="hero">
+            <h1>Welcome to Fine Arts Studio</h1>
+            <p>A creative space for painting, drawing, and art lovers in Babylon.</p>
+            <a href="about.html" class="btn">Learn More</a>
+            <button type="button" class="btn" onclick="toggleInfo()">Working Hours</button>
 
-        <div id="extra-info" class="info-box hide">
-            <p><b>Working Hours:</b> Sunday to Thursday (9:00 AM - 5:00 PM)</p>
-            <p><b>Entry:</b> Free for all visitors</p>
-        </div>
+            <div id="extra-info" class="info-box hide">
+                <p><strong>Hours:</strong> Sunday - Thursday (9:00 AM - 5:00 PM)</p>
+                <p><strong>Entry:</strong> Free for all visitors</p>
+            </div>
+        </section>
 
-        <hr>
+        <section class="highlights">
+            <h2>Our Services</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Art Gallery</h3>
+                    <p>We display paintings and handmade artworks created by local artists in Hillah.</p>
+                </div>
+                <div class="card">
+                    <h3>Drawing Lessons</h3>
+                    <p>Weekly practical classes for beginners to learn pencil sketching and watercolor.</p>
+                </div>
+                <div class="card">
+                    <h3>Painting Tools</h3>
+                    <p>We provide quality brushes, canvases, and oil colors for students and artists.</p>
+                </div>
+            </div>
+        </section>
 
-        <h3>Our Services</h3>
-        <div class="card">
-            <h4>1. Art Gallery</h4>
-            <p>We display paintings and handmade artworks created by local artists in Hillah.</p>
-        </div>
-        <div class="card">
-            <h4>2. Drawing Lessons</h4>
-            <p>Weekly practical classes for beginners to learn pencil sketching and watercolor.</p>
-        </div>
-        <div class="card">
-            <h4>3. Painting Tools</h4>
-            <p>We provide quality brushes, canvases, and oil colors for students and artists.</p>
-        </div>
+        <section class="prices">
+            <h2>Workshop Prices</h2>
+            <table>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Duration</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Pencil Drawing Basics</td>
+                    <td>2 Weeks</td>
+                    <td>25,000 IQD</td>
+                </tr>
+                <tr>
+                    <td>Watercolor Painting</td>
+                    <td>3 Weeks</td>
+                    <td>35,000 IQD</td>
+                </tr>
+                <tr>
+                    <td>Oil Painting Workshop</td>
+                    <td>4 Weeks</td>
+                    <td>50,000 IQD</td>
+                </tr>
+            </table>
+        </section>
+    </main>
 
-        <hr>
-
-        <h3>Featured Artworks</h3>
-        <div class="card">
-            <h4>Babylon Sunset</h4>
-            <p>Artist: Sara Ahmed | Style: Oil on Canvas | Year: 2025</p>
-        </div>
-        <div class="card">
-            <h4>Euphrates River</h4>
-            <p>Artist: Ali Kareem | Style: Watercolor | Year: 2026</p>
-        </div>
-        <div class="card">
-            <h4>Old Hillah Market</h4>
-            <p>Artist: Noor Hassan | Style: Pencil Sketch | Year: 2026</p>
-        </div>
-
-        <hr>
-
-        <h3>Workshop Prices</h3>
-        <table border="1" cellpadding="10" cellspacing="0" width="100%">
-            <tr>
-                <th>Course Name</th>
-                <th>Duration</th>
-                <th>Price</th>
-            </tr>
-            <tr>
-                <td>Pencil Drawing Basics</td>
-                <td>2 Weeks</td>
-                <td>25,000 IQD</td>
-            </tr>
-            <tr>
-                <td>Watercolor Painting</td>
-                <td>3 Weeks</td>
-                <td>35,000 IQD</td>
-            </tr>
-            <tr>
-                <td>Oil Painting Workshop</td>
-                <td>4 Weeks</td>
-                <td>50,000 IQD</td>
-            </tr>
-        </table>
-    </div>
-
-    <!-- About Page -->
-    <div id="about" class="box hide">
-        <h1>About Us</h1>
-        <p>Fine Arts Studio is an art space in Hillah founded to support young artists and art students.</p>
-        <p>We believe that everyone can learn how to draw with simple guidance and regular practice.</p>
-
-        <hr>
-
-        <h3>Our Story</h3>
-        <p>The studio started in 2023 as a small gathering for art lovers in Babylon. Today, we host monthly exhibitions and train dozens of beginners every month.</p>
-
-        <hr>
-
-        <h3>Our Goals</h3>
-        <ol>
-            <li>Support local artists and show their work to the public.</li>
-            <li>Teach beginners how to draw step by step.</li>
-            <li>Make weekly art events and friendly competitions.</li>
-            <li>Build an active art community in Babylon.</li>
-        </ol>
-
-        <hr>
-
-        <h3>Our Team</h3>
-        <div class="card">
-            <h4>Zaid Mahmood</h4>
-            <p>Studio Manager & Oil Painting Instructor</p>
-        </div>
-        <div class="card">
-            <h4>Mariam Adel</h4>
-            <p>Watercolor & Sketching Teacher</p>
-        </div>
-        <div class="card">
-            <h4>Mustafa Saad</h4>
-            <p>Exhibition Coordinator</p>
-        </div>
-    </div>
-
-    <!-- Contact Page -->
-    <div id="contact" class="box hide">
-        <h1>Contact Us</h1>
-        <p>Have a question about our courses or gallery? Send us a message below.</p>
-
-        <form onsubmit="return sendForm()">
-            <p>Name:</p>
-            <input type="text" id="name">
-
-            <p>Email:</p>
-            <input type="email" id="email">
-
-            <p>Message:</p>
-            <textarea id="msg" rows="4" cols="30" onkeyup="countLetters()"></textarea>
-            <p id="counter">Characters: 0</p>
-
-            <button type="submit">Send</button>
-        </form>
-
-        <hr>
-
-        <h3>Studio Location & Info</h3>
-        <p><b>Address:</b> Street 40, Hillah, Babylon</p>
-        <p><b>Phone:</b> 07801234567</p>
-        <p><b>Email:</b> info@fineartsstudio.com</p>
-
-        <hr>
-
-        <h3>Frequently Asked Questions</h3>
-        <div class="card">
-            <h4>Do I need experience to join?</h4>
-            <p>No, our beginner courses start from zero.</p>
-        </div>
-        <div class="card">
-            <h4>Are drawing tools included?</h4>
-            <p>Yes, basic pencils and papers are provided in the first lesson.</p>
-        </div>
-    </div>
-
-    <div class="footer">
-        <p>Fine Arts Studio - 2026</p>
-        <button onclick="scrollToTop()">Back to Top</button>
-    </div>
+    <footer>
+        <p>Fine Arts Studio - Babylon 2026</p>
+        <button type="button" onclick="scrollToTop()">Back to Top</button>
+    </footer>
 
     <script src="web.js"></script>
 </body>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Fine Arts Studio</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Fine Arts Studio</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="content.html" class="active">Contact</a>
+        </nav>
+        <button type="button" onclick="changeTheme()">Dark Mode</button>
+    </header>
+
+    <main>
+        <section class="content-box">
+            <h1>Contact Us</h1>
+            <p>Have a question about our courses or gallery? Fill out the form below.</p>
+
+            <form onsubmit="return sendForm()">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject">
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" onkeyup="countLetters()"></textarea>
+                <p id="counter">Characters: 0</p>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+
+        <section class="content-box">
+            <h2>Studio Location &amp; Information</h2>
+            <p><strong>Address:</strong> Street 40, Hillah, Babylon</p>
+            <p><strong>Phone:</strong> 07801234567</p>
+            <p><strong>Email:</strong> info@fineartsstudio.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fine Arts Studio - Babylon 2026</p>
+        <button type="button" onclick="scrollToTop()">Back to Top</button>
+    </footer>
+
+    <script src="web.js"></script>
+</body>
+</html>
